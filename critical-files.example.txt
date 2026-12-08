@@ -1,0 +1,12 @@
+# Critical files — one relative path per line.
+# Only these files are backed up. Anything not listed is deliberately
+# NOT backed up, so keep this list current: when a file becomes
+# load-bearing, add it here.
+#
+# Generic examples — replace with your own:
+identity.md
+notes/long-term-memory.md
+config/app-config.json
+config/deploy-settings.toml
+scripts/deploy.sh
+scripts/health-check.py
